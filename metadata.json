@@ -1,0 +1,6 @@
+{
+  "name": "ProjectGen AI",
+  "description": "An AI-powered mentoring platform that helps college students generate, plan, and build complete mini and final-year projects from start to finish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
